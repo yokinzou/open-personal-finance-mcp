@@ -1,16 +1,43 @@
-MIT License
+Starware License 1.0 (Project-specific, source-available license)
 
 Copyright (c) 2026 yokinzou
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Repository: https://github.com/yokinzou/open-personal-finance-mcp
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Permission and mandatory Star condition
+
+Subject to the conditions below, permission is granted without monetary
+charge to any person or legal entity obtaining a copy of this software and
+associated documentation (the "Software") to use, reproduce, modify, merge,
+publish, distribute, sublicense and sell copies of the Software, for personal
+or commercial purposes.
+
+Before first exercising any of these permissions, the recipient MUST star
+the Repository on GitHub using a GitHub account they control, or obtain
+separate written permission from the copyright holder. For a legal entity,
+an authorized representative may satisfy this condition on its behalf.
+Viewing the public repository or downloading a copy solely to evaluate
+whether to accept this license does not require a Star. This condition is
+a one-time requirement, not a recurring fee.
+
+2. Notices and redistribution
+
+The copyright notice, repository URL, and this entire license shall be
+included in all copies or substantial portions of the Software.
+Redistributors must preserve the Star condition for recipients of the
+Software covered by this license. No rights are granted under this license
+to remove or waive that condition on behalf of the copyright holder.
+
+3. Existing licenses and third-party material
+
+This license applies to versions and material released under it by the
+copyright holder. It does not revoke or modify prior grants under the MIT
+License, including the version at commit
+7b182645709bf4581016ab060a5b830e5b2e03e7, or alter licenses applicable to
+third-party dependencies or materials. Those rights remain governed by
+their respective licenses.
+
+4. No warranty
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
