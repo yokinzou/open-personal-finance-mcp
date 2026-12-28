@@ -7,7 +7,7 @@ name = "personal-finance-mcp"
 version = "0.1.0"
 description = "Self-hosted personal finance backend, dashboard, and Streamable HTTP MCP server"
 readme = "README.md"
-license = "MIT"
+license = { file = "LICENSE" }
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",
