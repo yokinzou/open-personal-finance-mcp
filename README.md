@@ -37,6 +37,9 @@ Self-hosted personal finance backend, mobile-friendly web dashboard, and **Strea
 
 <sub><em>All screenshots above use synthetic demo data.</em></sub>
 
+> [!IMPORTANT]
+> **Star required before use.** This project is source-available under the custom Starware License 1.0. Before first using, modifying, or redistributing material released under this license, please [star this repository on GitHub](https://github.com/yokinzou/open-personal-finance-mcp) (or obtain separate written permission). Personal and commercial use are free of monetary charge, subject to the [license terms](LICENSE).
+
 ## Local Development
 
 ```bash
@@ -161,4 +164,6 @@ historical transactions.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[Starware License 1.0](LICENSE) — a project-specific, source-available license requiring a GitHub Star before first use (or separate written permission). It is not the standard MIT License or an OSI-approved open-source license.
+
+Previously granted MIT rights remain unchanged; see the [original MIT-licensed commit](https://github.com/yokinzou/open-personal-finance-mcp/tree/7b182645709bf4581016ab060a5b830e5b2e03e7). Third-party licenses remain unchanged.
